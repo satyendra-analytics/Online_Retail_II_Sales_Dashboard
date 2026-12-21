@@ -13,7 +13,7 @@ This project analyzes transaction data from a UK-based online retailer that sell
 
 ## Tools Used
 - Microsoft Excel (Pivot Tables, Pivot Charts, Slicers, Formulas)
-- Data cleaning with Excel functions / Power Query
+- Data cleaning with Power Query
 
 ## Data Cleaning Steps
 - Removed duplicate records
