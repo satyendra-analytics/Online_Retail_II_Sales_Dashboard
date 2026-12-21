@@ -39,17 +39,6 @@ This project analyzes transaction data from a UK-based online retailer that sell
 ## Dashboard Preview
 <img width="1118" height="741" alt="WhatsApp Image 2026-12-18 at 12 39 53 PM" src="https://github.com/user-attachments/assets/86f67a43-f778-40b7-a99d-76990881af86" />
 
-
-## Files in this Repository
-- `images/` - Dashboard screenshots
-- `[Your_File_Name].xlsx` - Excel dashboard file (if size allows)
-- Full Excel file: [Google Drive link](PASTE_YOUR_LINK_HERE)
-
-## How to Use
-1. Download the Excel file from the Drive link above.
-2. Open it in Microsoft Excel.
-3. Use the slicers to filter by year, country or month.
-
 ## Author
 **[Your Name]**
 B.Tech, Petroleum Engineering, IIT (ISM) Dhanbad
