@@ -6,7 +6,7 @@ An interactive Excel dashboard analyzing UK-based online retail sales for **2009
 This project analyzes transaction data from a UK-based online retailer that sells gift-ware, mostly to wholesalers. The goal is to clean the raw data and turn it into a dashboard that shows revenue trends, top products and top-performing countries.
 
 ## Dataset
-- **Source:** [Online Retail II - UCI Machine Learning Repository](https://archive.ics.uci.edu/dataset/502/online+retail+ii)
+- **Source:** [[Online Retail II - UCI Machine Learning Repository](https://archive.ics.uci.edu/dataset/502/online+retail+ii)](https://www.kaggle.com/datasets/mashlyn/online-retail-ii-uci)
 - **Period used:** 2009 and 2010 only
 - **Total rows:** 539,992
 - **Key columns:** Invoice, StockCode, Description, Quantity, InvoiceDate, Price, Customer ID, Country
@@ -30,13 +30,15 @@ This project analyzes transaction data from a UK-based online retailer that sell
 - Interactive slicers: Year, Country, Month
 
 ## Key Insights
-1. [Example: Revenue peaked in November, indicating strong seasonal demand]
-2. [Example: United Kingdom contributed X% of total revenue]
-3. [Example: Top product was ______ with revenue of ______]
-4. [Example: Cancelled orders accounted for X% of all invoices]
+1. Total sales were £10.29M from 26,461 orders and 4,412 customers, with sales rising strongly from September onwards.
+2. The United Kingdom contributed 86% of total sales.
+3. Regency Cakestand 3 Tier was the top product by sales, while White Hanging Heart T-Light Holder led by quantity (61,074 units).
+4. Registered customers generated 87% of sales and guests 13%.
+5. Sales were highest on Thursdays and around midday.
 
 ## Dashboard Preview
-![Dashboard](images/dashboard.png)
+<img width="1118" height="741" alt="WhatsApp Image 2026-12-18 at 12 39 53 PM" src="https://github.com/user-attachments/assets/86f67a43-f778-40b7-a99d-76990881af86" />
+
 
 ## Files in this Repository
 - `images/` - Dashboard screenshots
