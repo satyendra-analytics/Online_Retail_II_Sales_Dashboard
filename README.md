@@ -38,8 +38,3 @@ This project analyzes transaction data from a UK-based online retailer that sell
 
 ## Dashboard Preview
 <img width="1118" height="741" alt="WhatsApp Image 2026-12-18 at 12 39 53 PM" src="https://github.com/user-attachments/assets/86f67a43-f778-40b7-a99d-76990881af86" />
-
-## Author
-**[Your Name]**
-B.Tech, Petroleum Engineering, IIT (ISM) Dhanbad
-[LinkedIn link] | [Email]
